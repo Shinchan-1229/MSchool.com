@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>M School Registration Form</title>
+  <link rel="icon" type="image/png" href="{{ url_for('static', filename='MLogo.png') }}">
+  <link rel="stylesheet" type="text/css" href="/style.css">
+
+</head>
+<body class="rg">
+
+<div class="loader" id="loader">
+    <img src="MLogo.png" alt="Loading Logo">
+  </div>
+
+  <form action="/submit" method="post">
+    <h2>Register</h2>
+    
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name" required>
+
+    <label for="dob">Date of Birth:</label>
+    <input type="date" id="dob" name="dob" required>
+
+    <label for="gender">Gender:</label>
+    <select id="gender" name="gender" required>
+      <option value="">--Select--</option>
+      <option value="Male">Male</option>
+      <option value="Female">Female</option>
+      <option value="Other">Other</option>
+    </select>
+
+    <label for="address">Address:</label>
+    <textarea id="address" name="address" rows="3" required></textarea>
+
+    <label for="contact">Contact No:</label>
+    <input type="tel" id="contact" name="contact" pattern="[0-9]{10}" required>
+
+    <button type="submit">Register</button>
+  </form>
+<script src="/script.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>
